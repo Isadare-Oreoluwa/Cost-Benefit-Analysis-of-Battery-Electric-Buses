@@ -121,7 +121,7 @@ The comprehensive project report covers:
 - Sensitivity Analysis
 - Policy Implications and Recommendations
 
-📄 **View Report:** [Add report link]
+📄 **View Report:** [CBA Report](https://github.com/Isadare-Oreoluwa/Cost-Benefit-Analysis-of-Battery-Electric-Buses/blob/main/CBA_Report.docx)
 
 ---
 
